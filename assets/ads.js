@@ -1,6 +1,6 @@
 /* Fewerwatts — loads in the <head> of every page. */
 window.FW_CONFIG = {
-  gtm: '', /* Google tag (Analytics) */
+  gtm: 'GTM-PVW72GSG', /* Google tag (Analytics) */
   scripts: []         /* Mowplayer tags */
 };
 (function (c, w, d) {
